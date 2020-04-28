@@ -33,3 +33,6 @@ b. You can run blockit list to check which IPs are blocked at the moment.
 Note: This needs to be run as Administrator.
 
 Note: if you wanted outgoing or incoming traffic blocked so we added both dir=in and dir=out. We can delete one or the other (or leave them both for both directions).
+
+**Vulnerability Management**
+1. [Vfeed](https://vfeed.io/)
