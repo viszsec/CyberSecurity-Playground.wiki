@@ -39,6 +39,7 @@ Note: if you wanted outgoing or incoming traffic blocked so we added both dir=in
 **Pentesting**
 1. [Introduction to Pentesting](https://github.com/klks/Introduction_to_pentesting)
 2. [Atomic Red Team](https://github.com/redcanaryco/atomic-red-team)
+3. [Passive Recon & Asset Discovery](https://delta.navisec.io/osint-for-pentesters-part-1-passive-recon-and-asset-discovery/)
 
 **Malware**
 0 day malware prevention / detection Using Open Source
