@@ -2,10 +2,6 @@ Welcome to the CyberSecurity-Playground wiki!
 
 A good reference for my CyberSecurity Playground
 
-**Malware**
-0 day malware prevention / detection Using Open Source
-1. <a href="https://www.slideshare.net/mobile/mynog/zero-day-malware-detectionprevention-using-open-source-software">0 day malware preventio / detection</a>
-
 **IP Addresses Blocking**
  
 `@echo off`
@@ -42,3 +38,7 @@ Note: if you wanted outgoing or incoming traffic blocked so we added both dir=in
 
 **Pentesting**
 1. [Introduction to Pentesting](https://github.com/klks/Introduction_to_pentesting)
+
+**Malware**
+0 day malware prevention / detection Using Open Source
+1. <a href="https://www.slideshare.net/mobile/mynog/zero-day-malware-detectionprevention-using-open-source-software">0 day malware preventio / detection</a>
