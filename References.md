@@ -50,3 +50,6 @@ Note: if you wanted outgoing or incoming traffic blocked so we added both dir=in
 **Threat Intelligence**
 1. _Empowering Hypotesis_
 2. _Strategic Reporting_
+
+**Audit and Automated Framework**
+1. [Chef Inspec](https://www.inspec.io/)
