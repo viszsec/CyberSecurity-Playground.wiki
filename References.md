@@ -7,7 +7,7 @@ A good reference for my CyberSecurity Playground
 1. <a href="https://www.slideshare.net/mobile/mynog/zero-day-malware-detectionprevention-using-open-source-software">0 day malware preventio / detection</a>
 
 **IP Addresses Blocking**
-1. Code
+1. 
 `@echo off`
 `if "%1"=="list" (`
   `netsh advfirewall firewall show rule Blockit | findstr RemoteIP`
