@@ -60,3 +60,4 @@ Note: if you wanted outgoing or incoming traffic blocked so we added both dir=in
 
 **Threat Hunting**
 1. [MageCart](https://censys.io/blog/magecart-threat-hunting-edition)
+2. [DNS over HTTPS](https://blog.redteam.pl/2019/04/dns-based-threat-hunting-and-doh.html?m=1)
