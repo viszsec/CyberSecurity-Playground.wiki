@@ -57,3 +57,6 @@ Note: if you wanted outgoing or incoming traffic blocked so we added both dir=in
 
 **Audit and Automated Framework**
 1. [Chef Inspec](https://www.inspec.io/)
+
+**Threat Hunting**
+1. [MageCart](https://censys.io/blog/magecart-threat-hunting-edition)
