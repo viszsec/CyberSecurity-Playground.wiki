@@ -48,5 +48,5 @@ Note: if you wanted outgoing or incoming traffic blocked so we added both dir=in
 2. [Reversing for Beginners](https://beginners.re/)
 
 **Threat Intelligence**
-_Empowering Hypotesis_
-_Strategic Reporting_
+1. _Empowering Hypotesis_
+2. _Strategic Reporting_
