@@ -42,4 +42,6 @@ Note: if you wanted outgoing or incoming traffic blocked so we added both dir=in
 **Malware**
 0 day malware prevention / detection Using Open Source
 1. <a href="https://www.slideshare.net/mobile/mynog/zero-day-malware-detectionprevention-using-open-source-software">0 day malware preventio / detection</a>
-2. ![Dissected PE-Windows Breakthrough](blob:https://web.telegram.org/#/im?p=c1057698139_16522297623456163472)
+
+**Reversing**
+1. [Dissected PE Breakthrough](http://web.cse.ohio-state.edu/~reeves.92/CSE2421/HelloWorldGoal.pdf)
