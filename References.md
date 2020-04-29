@@ -45,11 +45,16 @@ Note: if you wanted outgoing or incoming traffic blocked so we added both dir=in
 4. [OWASP Nettacker](https://github.com/zdresearch/OWASP-Nettacker)
 5. [Active Directory Attack & Defense](https://github.com/infosecn1nja/AD-Attack-Defense)
 6. [Windows 10 Recommended Block Rules](https://docs.microsoft.com/en-us/windows/security/threat-protection/windows-defender-application-control/microsoft-recommended-block-rules)
+7. [Application Whitelisting Bypass (DotNet)](https://bohops.com/2019/08/19/dotnet-core-a-vector-for-awl-bypass-defense-evasion/)
 
 **Malware**
 1. [0 day malware prevention / detection](https://www.slideshare.net/mobile/mynog/zero-day-malware-detectionprevention-using-open-source-software)
 2. [Ransomware Protection and Containment Strategies](https://www.fireeye.com/content/dam/fireeye-www/current-threats/pdfs/wp-ransomware-protection-and-containment-strategies.pdf)
 3. [Understanding Malware](https://maxkersten.nl/wp-content/uploads/2018/11/Understanding-Malware.pdf)
+4. [Multi-Platform Malware](https://maxkersten.nl/wp-content/uploads/2018/11/Multi-platform-Malware.pdf)
+5. [Google Play BankBot Trojan 0 detection](https://www.threatfabric.com/blogs/sophisticated_google_play_bankbot_trojan_campaigns.html)
+6. [Android Two Stages Decryption](https://maxkersten.nl/wp-content/uploads/2018/11/MalwareAnalyse.pdf)
+7. [Multiple Platform Malware Databases](https://github.com/ThisIsLibra/MalPull)
 
 **Reversing**
 1. [Dissected PE Breakthrough](http://web.cse.ohio-state.edu/~reeves.92/CSE2421/HelloWorldGoal.pdf)
