@@ -47,7 +47,7 @@ Note: if you wanted outgoing or incoming traffic blocked so we added both dir=in
 
 **Malware**
 1. [0 day malware prevention / detection](https://www.slideshare.net/mobile/mynog/zero-day-malware-detectionprevention-using-open-source-software)
-2.[Ransomware Protection and Containment Strategies](https://www.fireeye.com/content/dam/fireeye-www/current-threats/pdfs/wp-ransomware-protection-and-containment-strategies.pdf)
+2. [Ransomware Protection and Containment Strategies](https://www.fireeye.com/content/dam/fireeye-www/current-threats/pdfs/wp-ransomware-protection-and-containment-strategies.pdf)
 
 **Reversing**
 1. [Dissected PE Breakthrough](http://web.cse.ohio-state.edu/~reeves.92/CSE2421/HelloWorldGoal.pdf)
