@@ -73,4 +73,4 @@ Note: if you wanted outgoing or incoming traffic blocked so we added both dir=in
 
 **Digital Forensic and Incident Response (DFIR)**
 1. [Banking Trojan](https://articles.forensicfocus.com/2019/05/06/following-the-rtm-forensic-examination-of-a-computer-infected-with-a-banking-trojan/)
-2. [DFIR CheatSheet](https://www.jaiminton.com/cheatsheet/DFIR/)
+2. [DFIR Cheat Sheet](https://www.jaiminton.com/cheatsheet/DFIR/)
