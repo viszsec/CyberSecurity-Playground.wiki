@@ -67,6 +67,7 @@ Note: if you wanted outgoing or incoming traffic blocked so we added both dir=in
 1. [MageCart](https://censys.io/blog/magecart-threat-hunting-edition)
 2. [DNS over HTTPS](https://blog.redteam.pl/2019/04/dns-based-threat-hunting-and-doh.html?m=1)
 3. [Hunting TA with TLS Cert](https://mpars0ns.github.io/archc0n-2016-tls-slides/#/17)
+4. [Hunting for Privilege Escalation](https://www.slideshare.net/heirhabarov/hunting-for-privilege-escalation-in-windows-environment)
 
 **Log Management**
 1. [Windows Powershell Logging Cheat Sheet](https://static1.squarespace.com/static/552092d5e4b0661088167e5c/t/5ba3dc87e79c703f9bfff29a/1537465479833/Windows+PowerShell+Logging+Cheat+Sheet+ver+Sept+2018+v2.2.pdf)
