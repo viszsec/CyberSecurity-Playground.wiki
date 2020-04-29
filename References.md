@@ -32,6 +32,7 @@ Note: if you wanted outgoing or incoming traffic blocked so we added both dir=in
 
 **Vulnerability Management**
 1. [Vfeed](https://vfeed.io/)
+2. [Proactive Detection Content of Specific Vulnerability Mapped Against ATT&CK Sigma](https://medium.com/@ab_65156/proactive-detection-content-cve-2019-0708-vs-mitre-att-ck-sigma-elastic-and-arcsight-22f9ebae7d82)
 
 **DDoS**
 1. [ICMP Flooding](https://www.netresec.com/index.ashx?page=Blog&month=2016-11&post=BlackNurse-Denial-of-Service-Attack)
