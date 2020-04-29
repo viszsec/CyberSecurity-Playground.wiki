@@ -40,6 +40,7 @@ Note: if you wanted outgoing or incoming traffic blocked so we added both dir=in
 1. [Introduction to Pentesting](https://github.com/klks/Introduction_to_pentesting)
 2. [Atomic Red Team](https://github.com/redcanaryco/atomic-red-team)
 3. [Passive Recon & Asset Discovery](https://delta.navisec.io/osint-for-pentesters-part-1-passive-recon-and-asset-discovery/)
+4. [OWASP Nettacker](https://github.com/zdresearch/OWASP-Nettacker)
 
 **Malware**
 0 day malware prevention / detection Using Open Source
@@ -65,3 +66,4 @@ Note: if you wanted outgoing or incoming traffic blocked so we added both dir=in
 
 **Log Management**
 1. [Windows Powershell Logging Cheat Sheet](https://static1.squarespace.com/static/552092d5e4b0661088167e5c/t/5ba3dc87e79c703f9bfff29a/1537465479833/Windows+PowerShell+Logging+Cheat+Sheet+ver+Sept+2018+v2.2.pdf)
+2. 
