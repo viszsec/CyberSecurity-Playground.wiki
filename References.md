@@ -61,6 +61,7 @@ Note: if you wanted outgoing or incoming traffic blocked so we added both dir=in
 3. [Guide To Cyber Threat Intelligence](https://cryptome.org/2015/09/cti-guide.pdf)
 4. [Reporting Template](https://zeltser.com/cyber-threat-intel-and-ir-report-template/)
 5. [RecordedFuture Threat Intelligence Handbook](https://go.recordedfuture.com/hubfs/ebooks/threat-intelligence-handbook.pdf?utm_campaign=THR-BOO&utm_source=hs_automation&utm_medium=email&utm_content=66359789&_hsenc=p2ANqtz--5xAoze0C0CkgQPW-HntN85YBy26hFwMeAsTcl2y5KL2WHbU_z2mdXPdDTGUjTLUpwghyd3UVWOztRhSjcyKKn5YRIyw&_hsmi=66359789)
+6. [How Threat Intelligence Helps Organizations](https://www.threathunting.se/2019/11/21/threat-intelligence/)
 
 **Audit and Automated Framework**
 1. [Chef Inspec](https://www.inspec.io/)
