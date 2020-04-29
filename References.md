@@ -42,6 +42,7 @@ Note: if you wanted outgoing or incoming traffic blocked so we added both dir=in
 3. [Passive Recon & Asset Discovery](https://delta.navisec.io/osint-for-pentesters-part-1-passive-recon-and-asset-discovery/)
 4. [OWASP Nettacker](https://github.com/zdresearch/OWASP-Nettacker)
 5. [Active Directory Attack & Defense](https://github.com/infosecn1nja/AD-Attack-Defense)
+6. [Windows 10 Recommended Block Rules](https://docs.microsoft.com/en-us/windows/security/threat-protection/windows-defender-application-control/microsoft-recommended-block-rules)
 
 **Malware**
 0 day malware prevention / detection Using Open Source
