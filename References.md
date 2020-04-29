@@ -36,11 +36,12 @@ Note: if you wanted outgoing or incoming traffic blocked so we added both dir=in
 **DDoS**
 1. [ICMP Flooding](https://www.netresec.com/index.ashx?page=Blog&month=2016-11&post=BlackNurse-Denial-of-Service-Attack)
 
-**Pentesting**
+**Pentesting & Defending**
 1. [Introduction to Pentesting](https://github.com/klks/Introduction_to_pentesting)
 2. [Atomic Red Team](https://github.com/redcanaryco/atomic-red-team)
 3. [Passive Recon & Asset Discovery](https://delta.navisec.io/osint-for-pentesters-part-1-passive-recon-and-asset-discovery/)
 4. [OWASP Nettacker](https://github.com/zdresearch/OWASP-Nettacker)
+5. [Active Directory Attack & Defense](https://github.com/infosecn1nja/AD-Attack-Defense)
 
 **Malware**
 0 day malware prevention / detection Using Open Source
