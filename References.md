@@ -71,4 +71,4 @@ Note: if you wanted outgoing or incoming traffic blocked so we added both dir=in
 2. 
 
 **Forensic Investigation**
-1. [Banking Trojan Forensic Investigation](https://articles.forensicfocus.com/2019/05/06/following-the-rtm-forensic-examination-of-a-computer-infected-with-a-banking-trojan/)
+1. [Banking Trojan](https://articles.forensicfocus.com/2019/05/06/following-the-rtm-forensic-examination-of-a-computer-infected-with-a-banking-trojan/)
