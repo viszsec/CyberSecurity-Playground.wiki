@@ -69,3 +69,6 @@ Note: if you wanted outgoing or incoming traffic blocked so we added both dir=in
 **Log Management**
 1. [Windows Powershell Logging Cheat Sheet](https://static1.squarespace.com/static/552092d5e4b0661088167e5c/t/5ba3dc87e79c703f9bfff29a/1537465479833/Windows+PowerShell+Logging+Cheat+Sheet+ver+Sept+2018+v2.2.pdf)
 2. 
+
+**Forensic Investigation**
+1. [Banking Trojan Forensic Investigation](https://articles.forensicfocus.com/2019/05/06/following-the-rtm-forensic-examination-of-a-computer-infected-with-a-banking-trojan/)
