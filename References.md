@@ -51,6 +51,7 @@ Note: if you wanted outgoing or incoming traffic blocked so we added both dir=in
 **Reversing**
 1. [Dissected PE Breakthrough](http://web.cse.ohio-state.edu/~reeves.92/CSE2421/HelloWorldGoal.pdf)
 2. [Reversing for Beginners](https://beginners.re/)
+3. [Deobfuscating APT Flow Graphs with cutter and radare2](https://research.checkpoint.com/2019/deobfuscating-apt32-flow-graphs-with-cutter-and-radare2/)
 
 **Threat Intelligence**
 1. _Empowering Hypotesis_
