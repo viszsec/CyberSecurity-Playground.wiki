@@ -61,3 +61,4 @@ Note: if you wanted outgoing or incoming traffic blocked so we added both dir=in
 **Threat Hunting**
 1. [MageCart](https://censys.io/blog/magecart-threat-hunting-edition)
 2. [DNS over HTTPS](https://blog.redteam.pl/2019/04/dns-based-threat-hunting-and-doh.html?m=1)
+3. [Hunting TA with TLS Cert](https://mpars0ns.github.io/archc0n-2016-tls-slides/#/17)
