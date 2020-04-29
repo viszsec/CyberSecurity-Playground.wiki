@@ -36,6 +36,7 @@ Note: if you wanted outgoing or incoming traffic blocked so we added both dir=in
 
 **DDoS**
 1. [ICMP Flooding](https://www.netresec.com/index.ashx?page=Blog&month=2016-11&post=BlackNurse-Denial-of-Service-Attack)
+2. [Cache Poisoned DoS](https://cpdos.org/)
 
 **Pentesting & Defending**
 1. [Introduction to Pentesting](https://github.com/klks/Introduction_to_pentesting)
